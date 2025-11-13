@@ -1,0 +1,9 @@
+# Xfuzzer Requirements
+# This tool uses Bash scripting built-in Linux commands, no Python dependencies needed
+
+Required system packages:
+- curl
+- bash 4.0+
+
+Optional for better performance:
+- parallel (for faster processing)
